@@ -1,0 +1,31 @@
+{
+  "sortedMiddleware": [
+    "/"
+  ],
+  "middleware": {
+    "/": {
+      "env": [
+        "TELEPORT_WALL",
+        "TELEPORT_WALL_VERSION",
+        "TELEPORT_WALL_SECRET",
+        "TELEPORT_PROJECT_ID",
+        "TELEPORT_API_URL"
+      ],
+      "files": [
+        "server/edge-runtime-webpack.js",
+        "server/middleware.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "^/.*$"
+        }
+      ],
+      "wasm": [],
+      "assets": []
+    }
+  },
+  "functions": {},
+  "version": 2
+}
